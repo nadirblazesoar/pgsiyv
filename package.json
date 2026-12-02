@@ -1,0 +1,39 @@
+{
+  "name": "flock-defi-index",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Methodology, screening and rebalance proposals for the Flock DeFi Index (FDI) on Solana",
+  "type": "module",
+  "scripts": {
+    "screen": "tsx src/screen.ts",
+    "propose": "tsx src/propose.ts",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "site": "npx --yes serve site"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/nirholas/flock-defi-index#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/flock-defi-index.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/flock-defi-index/issues"
+  },
+  "keywords": [
+    "solana",
+    "defi",
+    "index-fund",
+    "index-methodology",
+    "rebalancing",
+    "portfolio",
+    "typescript"
+  ]
+}
